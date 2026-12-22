@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:linear-gradient(135deg, #101827, #243b55);
+    padding: 20px;
+
+}
+
+.calculator{
+    width: 100%;
+    max-width: 370px;
+    padding: 25px;
+    border-radius: 25px;
+    background: #172235;
+    box-shadow: 0 25px 60px rgb(0,0,0,0.5);
+
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom:30px;
+
+}
+
+.logo{
+    
+}
