@@ -17,3 +17,28 @@
     text-align: center;
     margin-bottom: 30px;
 }
+
+.sidebar-nav{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sidebar-nav a,
+.quick-access a
+{
+    color: black;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 12px;
+    font-size: 16px;
+
+}
+.sidebar-nav a.active{
+    background-color: #48bd00;
+}
+.sidebar-nav a:hover {
+    background-color: #137b2c;
+}
+
+.
