@@ -22,6 +22,7 @@
     display: flex;
     flex-direction: column;
     gap: 15px;
+    background:;
 }
 
 .sidebar-nav a,
@@ -41,4 +42,86 @@
     background-color: #137b2c;
 }
 
-.
+.quick-access {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.quick-access h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+.farm-market {
+    background-color: #29a900;
+}
+
+.farm-tech {
+    background-color: #087bea;
+}
+
+.chat-x {
+    background-color: #164b70;
+}
+.help-section {
+    background-color: #176431;
+    padding: 20px 12px;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+.logout {
+    margin-top: auto;
+    padding: 20px 10px;
+}
+.logout a {
+    color: #f2430e;
+    text-decoration: none;
+    font-weight: 600;
+   padding: 20px 12px;
+   margin-bottom: 10px;
+   border: 2px solid black;
+    border-radius: 12px ;
+    background-color: aqua;
+}
+.top-header {
+    height: 82px;
+    background-color: white;
+    padding: 0 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.top-header h1 {
+    color: #06431f;
+    font-size: 28px;
+}
+.search-bar input {
+    width: 340px;
+    padding: 14px 18px;
+    border: 1px solid #d9dfdf;
+    border-radius: 12px;
+    font-size: 14px;
+}
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.weather-info {
+    background-color: #f7f9fc;
+    padding: 12px 18px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+.notification {
+    font-size: 24px;
+}
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+}
